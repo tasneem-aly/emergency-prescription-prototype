@@ -2,7 +2,7 @@
 
 export default {
   // Service name
-  serviceName: 'Service name goes here',
+  serviceName: 'Emergency Prescription',
 
   // Port to run the prototype on locally
   port: 3000
